@@ -1,2 +1,6 @@
 # Video-Drone-Path-Finder-Workflow
-Continuously modeled in a 3D visualization, my workflow maps safe airspace, uses an A* algorithm and polynomial smoothing to generate a fluid, collision-free flight path around a subject’s trajectory, and calculates continuous camera angles to keep the subject in frame.
+My autonomous drone filming workflow is continuously modeled through an interactive 3D visualization and consists of four core stages:
+1. Environment Mapping: We construct a spatial map distinguishing open flight zones from obstacles, applying an inflation buffer around hazards to ensure a safe clearance margin.
+2. A Pathfinding:* Using the target subject’s mapped trajectory as a guide, we run an A* search algorithm to generate an initial collision-free route for the drone.
+3. Trajectory Smoothing: To make the flight path physically executable, we apply polynomial smoothing to transform the jagged, discrete waypoints into a continuous, fluid curve.
+4. Camera Gimbal Alignment: Finally, we compute and store the required camera orientation at every point along the smoothed path to keep the subject locked in frame throughout the flight.
