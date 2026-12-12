@@ -1,4 +1,7 @@
 # Video-Drone-Path-Finder-Workflow
+
+The purpose of this workflow is to find a valid and smooth path that can be used for video drones in film production to track a subject.
+
 My autonomous drone filming workflow is continuously modeled through an interactive 3D visualization and consists of four core stages:
 1. Environment Mapping: We construct a spatial map distinguishing open flight zones from obstacles, applying an inflation buffer around hazards to ensure a safe clearance margin.
 2. A Pathfinding:* Using the target subject’s mapped trajectory as a guide, we run an A* search algorithm to generate an initial collision-free route for the drone.
